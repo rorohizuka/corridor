@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+   .corridor {
+    display: grid;
+    grid-template-columns: 1fr 150px 1fr;
+    gap: 20px;
+    }
+
+   .path {
+     background: gray;
+     min-hight: 300px;
+     }
+
+   .shelf {
+     display: flex;
+     flex-direction: colum;
+     align-items: flex-start;
+     }
+
+  .card {
+     border: 1px solid black;
+     padding: 10px;
+     margin-bottom: 10px;
+     width: 120px;
+     cursor: pointer;
+     }
+
+   .card:hover {
+     background: #eeeeee;
+    }
+/*
+   .card p:last-child {
+     color: blue;
+     cursor: pointer;
+    }
+      
+       .card p:last-child:hover {
+         text-decoration: underline;
+         }
+*/
+  </style>
+</head>
+
+<body>
+ <h1>Serendipity Corridor</h1>
+
+ <div class="corridor">
+  <div class="shelf">
+    <div class="card" onclick="openMovie()">
+
+     <h3>Inception</h3>
+     <p>Taro</P>
+     <P>&#9654; Trailer</p>
+     </div>
+
+    <div class="card">
+      <h3>Arrival</h3>
+      <p>Hanako</p>
+      </div>
+ 
+ </div>
+  <div class="path">AISLE</div>
+  <div class="shelf">RIGHT</div>
+<script>
+function openMovie() {
+
+window.open("http://www.youtube.com/watch?v=YoHD9XEInc0");
+}
+</script>   
+</body>
+</html>
